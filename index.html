@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="es-PY">
+  <head>
+    <!-- =========================================================
+         CONFIGURACIÓN BÁSICA DEL DOCUMENTO
+    ========================================================== -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- =========================================================
+         TÍTULO DE LA PÁGINA
+    ========================================================== -->
+    <title>Román Servicios</title>
+
+    <!-- =========================================================
+         SEO BÁSICO
+         Descripción y autor para buscadores y metadatos
+    ========================================================== -->
+    <meta
+      name="description"
+      content="Empresa de transporte de cargas, importación y exportación en Paraguay, Brasil y Argentina."
+    />
+    <meta name="author" content="Román Servicios" />
+
+    <!-- =========================================================
+         GOOGLE FONTS
+         Fuente principal utilizada en la página
+    ========================================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- =========================================================
+         FONT AWESOME
+         Librería de íconos
+    ========================================================== -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- =========================================================
+         ARCHIVO CSS PRINCIPAL
+    ========================================================== -->
+    <link rel="stylesheet" href="css/stylos.css" />
+  </head>
+
+  <body>
+    <!-- =========================================================
+         HEADER / ENCABEZADO PRINCIPAL
+         Contiene logo, nombre de empresa y menú de navegación
+    ========================================================== -->
+    <header class="header">
+      <div class="container header-container">
+        <!-- LOGO Y MARCA -->
+        <a href="#inicio" class="brand">
+          <!-- LOGO DE LA EMPRESA -->
+          <!-- Reemplazar logo.png por el archivo real en la carpeta img -->
+          <div class="brand-logo">
+            <img src="img/logo.png" alt="Logo Román Servicios" />
+          </div>
+
+          <!-- TEXTO DE LA MARCA -->
+          <div class="brand-text">
+            <h1>Román Servicios</h1>
+            <p>Importación, exportación y transporte de cargas</p>
+          </div>
+        </a>
+
+        <!-- BOTÓN MENÚ MÓVIL -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav class="nav" id="navMenu">
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre">Sobre Nosotros</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#cobertura">Cobertura</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         CONTENIDO PRINCIPAL DE LA PÁGINA
+    ========================================================== -->
+    <main>
+      <!-- =======================================================
+           SECCIÓN HERO / INICIO
+           Presentación principal de la empresa
+      ======================================================== -->
+      <section class="hero" id="inicio">
+        <div class="container hero-grid">
+          <!-- TEXTO PRINCIPAL -->
+          <div class="hero-text">
+            <span class="tag">Soluciones logísticas confiables</span>
+            <h2>
+              Transporte de cargas e importación/exportación con seguridad y
+              puntualidad
+            </h2>
+            <p>
+              Servicio confiable y eficiente en Paraguay, Brasil y Argentina.
+              Ofrecemos soluciones logísticas adaptadas a cada necesidad.
+            </p>
+
+            <!-- BOTONES DE ACCIÓN -->
+            <div class="hero-buttons">
+              <a href="#servicios" class="btn btn-primary">Ver servicios</a>
+              <a href="#contacto" class="btn btn-outline">Contactar</a>
+            </div>
+
+            <!-- PUNTOS DESTACADOS -->
+            <div class="hero-highlights">
+              <div class="highlight-card">
+                <i class="fa-solid fa-route"></i>
+                <span>Cobertura local, regional e internacional</span>
+              </div>
+
+              <div class="highlight-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Compromiso con seguridad y responsabilidad</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- TARJETA LATERAL DE SERVICIOS PRINCIPALES -->
+          <div class="hero-card card">
+            <span class="mini-tag">Román Servicios</span>
+            <h3>Servicios principales</h3>
+            <ul class="hero-list">
+              <li>
+                <i class="fa-solid fa-check"></i> Cargas nacionales e
+                internacionales
+              </li>
+              <li>
+                <i class="fa-solid fa-check"></i> Fletes locales y regionales
+              </li>
+              <li>
+                <i class="fa-solid fa-check"></i> Transporte personalizado
+              </li>
+            </ul>
+            <a href="#contacto" class="btn btn-primary btn-block">
+              Solicitar información
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           SECCIÓN SOBRE NOSOTROS
+           Información institucional de la empresa
+      ======================================================== -->
+      <section class="section section-light" id="sobre">
+        <div class="container">
+          <div class="section-heading">
+            <span class="tag">Sobre la empresa</span>
+            <h2>Compromiso, eficiencia y atención personalizada</h2>
+            <p>
+              Román Servicios es una empresa dedicada al rubro de importación,
+              exportación y transporte de cargas, ofreciendo soluciones
+              logísticas confiables a nivel nacional e internacional.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <!-- IMAGEN INSTITUCIONAL -->
+            <div class="about-image">
+              <!-- Reemplazar transporte.jpg por una foto real -->
+              <img src="img/transporte.jpg" alt="Empresa de transporte" />
+            </div>
+
+            <!-- TEXTO Y VALORES -->
+            <div class="about-content card">
+              <p>
+                Trabajamos con responsabilidad, compromiso y eficiencia para
+                asegurar que cada carga llegue a su destino en tiempo y forma.
+                Nuestro enfoque está en brindar un servicio personalizado que se
+                adapte a las necesidades de cada cliente.
+              </p>
+
+              <div class="values">
+                <span>Responsabilidad</span>
+                <span>Puntualidad</span>
+                <span>Seguridad</span>
+                <span>Compromiso</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           SECCIÓN SERVICIOS
+           Lista de servicios principales de la empresa
+      ======================================================== -->
+      <section class="section" id="servicios">
+        <div class="container">
+          <div class="section-heading">
+            <span class="tag">Nuestros servicios</span>
+            <h2>Soluciones para distintos tipos de carga</h2>
+            <p>
+              Transporte nacional e internacional, carga en general, servicio
+              especial, fletes locales y fletes regionales.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="card service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-earth-americas"></i>
+              </div>
+              <h3>Cargas Nacionales e Internacionales</h3>
+              <p>
+                Operaciones en Paraguay, Brasil y Argentina con enfoque
+                profesional.
+              </p>
+            </article>
+
+            <article class="card service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-boxes-stacked"></i>
+              </div>
+              <h3>Transporte de Carga</h3>
+              <p>
+                Mercaderías, productos comerciales y carga diversa según
+                necesidad.
+              </p>
+            </article>
+
+            <article class="card service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-gears"></i>
+              </div>
+              <h3>Servicio Especial</h3>
+              <p>
+                Transporte personalizado según requerimientos específicos del
+                cliente.
+              </p>
+            </article>
+
+            <article class="card service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <h3>Fletes Locales</h3>
+              <p>Atención logística en Saltos del Guairá.</p>
+            </article>
+
+            <article class="card service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-map"></i>
+              </div>
+              <h3>Fletes Regionales</h3>
+              <p>Cobertura regional en Canindeyú.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           SECCIÓN COBERTURA
+           Áreas donde opera la empresa
+      ======================================================== -->
+      <section class="section section-light" id="cobertura">
+        <div class="container">
+          <div class="section-heading">
+            <span class="tag">Cobertura</span>
+            <h2>Presencia local, regional e internacional</h2>
+            <p>
+              Operamos en Saltos del Guairá, Canindeyú y a nivel internacional.
+            </p>
+          </div>
+
+          <div class="coverage-grid">
+            <article class="card coverage-card">
+              <div class="coverage-icon">
+                <i class="fa-solid fa-city"></i>
+              </div>
+              <h3>Local</h3>
+              <p>Saltos del Guairá</p>
+            </article>
+
+            <article class="card coverage-card">
+              <div class="coverage-icon">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <h3>Regional</h3>
+              <p>Canindeyú</p>
+            </article>
+
+            <article class="card coverage-card">
+              <div class="coverage-icon">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <h3>Internacional</h3>
+              <p>Paraguay, Brasil y Argentina</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           SECCIÓN CONTACTO
+           Información y formulario de contacto
+      ======================================================== -->
+      <section class="section contact-section" id="contacto">
+        <div class="container">
+          <div class="section-heading">
+            <span class="tag">Contacto</span>
+            <h2>Hablemos de tu servicio o carga</h2>
+            <p>
+              Consultas sobre transporte, logística, fletes y servicios
+              especiales.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <div class="card contact-info">
+              <h3>Información de contacto</h3>
+
+              <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <span>Celular</span>
+                  <p>+595 983 373 803</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <span>Ubicación</span>
+                  <p>Saltos del Guairá, Paraguay</p>
+                </div>
+              </div>
+
+              <!-- CORREO OPCIONAL -->
+              <!--
+              <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <span>Correo</span>
+                  <p>contacto@empresa.com</p>
+                </div>
+              </div>
+              -->
+
+              <!-- DIRECCIÓN OPCIONAL -->
+              <!--
+              <div class="contact-item">
+                <i class="fa-solid fa-map-pin"></i>
+                <div>
+                  <span>Dirección</span>
+                  <p>Calle ejemplo 123</p>
+                </div>
+              </div>
+              -->
+
+              <div class="contact-note">
+                <strong>Atención:</strong>
+                <p>
+                  Consultas sobre transporte, fletes y servicios logísticos.
+                </p>
+              </div>
+            </div>
+
+            <!-- FORMULARIO DE CONTACTO -->
+            <div class="card contact-form">
+              <h3>Envíanos un mensaje</h3>
+
+              <!--
+                FORMULARIO CONECTADO A JAVASCRIPT Y EMAILJS
+                Los IDs deben coincidir con los usados en script.js
+              -->
+              <form id="formulario" novalidate>
+                <div class="form-group">
+                  <label for="nombre">Nombre completo</label>
+                  <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Ingresa tu nombre"
+                  />
+                  <small class="error-message" id="errorNombre"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="correo">Correo electrónico</label>
+                  <input
+                    type="email"
+                    id="correo"
+                   </div>
+
+    <div class="form-group">
+      <label for="mensaje">Mensaje</label>
+      <textarea
+        id="mensaje"
+        placeholder="Escribe tu consulta"
+      ></textarea>
+      <small class="error-message" id="errorMensaje"></small>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-block">
+      Enviar mensaje
+                </button>
+
+                <!-- MENSAJE DE ÉXITO O ERROR -->
+                <p class="form-success" id="formSuccess"></p>
+              </form>
+
+              <!-- =================================================
+                   CONTENEDOR DE TOAST NOTIFICATIONS
+                   Se usa para mostrar mensajes flotantes modernos
+              ================================================== -->
+              <div class="toast-container" id="toastContainer"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER / PIE DE PÁGINA
+         Información adicional y enlaces rápidos
+    ========================================================== -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <!-- MARCA EN FOOTER -->
+        <div class="footer-brand">
+          <h3>Román Servicios</h3>
+          <p>Importación, exportación y transporte de cargas.</p>
+        </div>
+
+        <!-- ENLACES RÁPIDOS -->
+        <div class="footer-links">
+          <h4>Enlaces rápidos</h4>
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre">Sobre Nosotros</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#cobertura">Cobertura</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+
+        <!-- DATOS DE CONTACTO EN FOOTER -->
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <p><i class="fa-solid fa-phone"></i> +595 983 373 803</p>
+          <p>
+            <i class="fa-solid fa-location-dot"></i> Saltos del Guairá, Paraguay
+          </p>
+          <p><i class="fa-brands fa-whatsapp"></i> WhatsApp disponible</p>
+
+          <!-- REDES SOCIALES OPCIONALES -->
+          <!--
+          <p><i class="fa-brands fa-facebook"></i> <a href="#">Facebook</a></p>
+          <p><i class="fa-brands fa-instagram"></i> <a href="#">Instagram</a></p>
+          -->
+        </div>
+      </div>
+
+      <!-- DERECHOS RESERVADOS -->
+      <div class="footer-bottom">
+        <p>© 2026 Román Servicios. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+    <!-- CONTENEDOR GLOBAL DE NOTIFICACIONES TOAST -->
+<div class="toast-container" id="toastContainer"></div>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a
+      href="https://wa.me/595983373803"
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="Contactar por WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <a
+      href="#inicio"
+      class="scroll-top"
+      id="scrollTop"
+      aria-label="Volver arriba"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- CONTENEDOR GLOBAL DE NOTIFICACIONES TOAST -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- EMAILJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- SCRIPT PRINCIPAL -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
